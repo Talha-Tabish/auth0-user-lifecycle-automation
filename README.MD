@@ -62,7 +62,7 @@ AUTH0_CLIENT_ID = "your_client_id"
 AUTH0_CLIENT_SECRET = "your_client_secret"
 AUTH0_AUDIENCE = "https://your-tenant.us.auth0.com/api/v2/"
 
-### Usage Examples: 
+## Usage Examples
 
 1. **Create a user**: 
 
@@ -118,3 +118,4 @@ Email: muhammad.tabish@ontariotechu.net
 ---
 
 *Note: This is a learning project demonstrating IAM automation concepts. For production use, implement additional security controls, monitoring, and compliance measures appropriate to your organization's requirements.*
+
